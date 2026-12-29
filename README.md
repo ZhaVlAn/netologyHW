@@ -23,3 +23,22 @@ homework
 Проброс портов задаётся при создании контейнера и не следит за тем, какой порт слушает сервис внутри. Nginx переехал на 81, а хост-порт 8080 всё ещё ведёт на порт 80 контейнера — там никто не слушает, поэтому соединение сбрасывается.
 
 <img width="1721" height="649" alt="image" src="https://github.com/user-attachments/assets/20b2d30f-540e-4499-8d82-a7844d0291d7" />
+
+
+Задача 3 пункт 11:
+<img width="1700" height="1631" alt="image" src="https://github.com/user-attachments/assets/0944d484-05fd-4beb-8ba1-860c6d72d8c2" />
+
+<img width="2519" height="1625" alt="image" src="https://github.com/user-attachments/assets/1e401bc7-274c-40ba-9070-e0eb42cc96fe" />
+
+<img width="2519" height="1634" alt="image" src="https://github.com/user-attachments/assets/7dd69629-7932-4316-bc5f-caa34beebc89" />
+
+<img width="952" height="959" alt="image" src="https://github.com/user-attachments/assets/8df2cbe5-279e-4a2c-b0c7-ed44eec746f7" />
+
+Задача 4:
+<img width="2056" height="1480" alt="image" src="https://github.com/user-attachments/assets/3f26c298-4a37-4269-98eb-382ed2aee5ad" />
+
+Задача 5 пункт 1:
+Какой из файлов был запущен и почему?
+
+Ответ: Compose предпочитает канонический compose.yaml. Поэтому был запущен только сервис portainer из compose.yaml, а не registry из docker-compose.yaml.
+<img width="1268" height="1010" alt="image" src="https://github.com/user-attachments/assets/35c66d7a-1c54-4233-8a33-5e528d7480b9" />
