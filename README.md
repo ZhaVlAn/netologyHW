@@ -42,3 +42,28 @@ homework
 
 Ответ: Compose предпочитает канонический compose.yaml. Поэтому был запущен только сервис portainer из compose.yaml, а не registry из docker-compose.yaml.
 <img width="1268" height="1010" alt="image" src="https://github.com/user-attachments/assets/35c66d7a-1c54-4233-8a33-5e528d7480b9" />
+
+Задача 5 
+
+include:
+  - docker-compose.yaml
+
+services:
+  portainer:
+    network_mode: host
+    image: portainer/portainer-ce:latest
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+
+<img width="1710" height="1174" alt="image" src="https://github.com/user-attachments/assets/7c10a610-0efe-4fb1-ba97-7c2958ad60e5" />
+
+<img width="1192" height="1505" alt="image" src="https://github.com/user-attachments/assets/ad8cb47b-ce03-483e-a9d0-5f6072ad1fbc" />
+
+<img width="1194" height="1144" alt="image" src="https://github.com/user-attachments/assets/8f08279b-5ce9-4c2f-a8b4-3ed96e19de8b" />
+
+<img width="906" height="1153" alt="image" src="https://github.com/user-attachments/assets/dcac4ab8-fa37-4f3d-899d-263e9963a638" />
+
+<img width="705" height="1134" alt="image" src="https://github.com/user-attachments/assets/ce860e21-53ba-4181-97b2-f5350a9e54f9" />
+
+<img width="2065" height="1517" alt="image" src="https://github.com/user-attachments/assets/513949a4-f205-412a-8fac-222276b2766d" />
+
