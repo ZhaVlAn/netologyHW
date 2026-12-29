@@ -12,3 +12,14 @@ homework
 
 Ответ:
 Контейнер остановился из-за того, что я прервал соединение с ним. Он воспринял signal 2 (SIGINT) как завершение работы корневого процесса. Из-за отсутсвия процессов docker перевел контейнер в Exited
+
+<img width="1570" height="788" alt="image" src="https://github.com/user-attachments/assets/261d6b33-9847-442b-9919-78924d8d7b13" />
+
+<img width="1874" height="1315" alt="image" src="https://github.com/user-attachments/assets/fc93fb23-df0f-4931-8797-4239b4aeae76" />
+
+Задача 3 пункт 10:
+Проверьте вывод команд: ss -tlpn | grep 127.0.0.1:8080 , docker port custom-nginx-t2, curl http://127.0.0.1:8080. Кратко объясните суть возникшей проблемы.
+
+Проброс портов задаётся при создании контейнера и не следит за тем, какой порт слушает сервис внутри. Nginx переехал на 81, а хост-порт 8080 всё ещё ведёт на порт 80 контейнера — там никто не слушает, поэтому соединение сбрасывается.
+
+<img width="1721" height="649" alt="image" src="https://github.com/user-attachments/assets/20b2d30f-540e-4499-8d82-a7844d0291d7" />
